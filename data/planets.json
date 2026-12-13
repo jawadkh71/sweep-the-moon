@@ -1,0 +1,50 @@
+[
+  {
+    "id": "moon",
+    "name": "Moon",
+    "unlock_prestige": 0,
+    "background_color": "#101c31",
+    "accent_color": "#a8b5c3",
+    "description": "Quiet craters beneath a small blue Earth."
+  },
+  {
+    "id": "mars",
+    "name": "Mars",
+    "unlock_prestige": 1,
+    "background_color": "#291b2c",
+    "accent_color": "#dc8865",
+    "description": "Iron-red ridges and a thin veil of dust."
+  },
+  {
+    "id": "jupiter",
+    "name": "Jupiter",
+    "unlock_prestige": 2,
+    "background_color": "#302134",
+    "accent_color": "#dba172",
+    "description": "A floating platform above amber cloud belts."
+  },
+  {
+    "id": "saturn",
+    "name": "Saturn",
+    "unlock_prestige": 3,
+    "background_color": "#26243b",
+    "accent_color": "#d9bd85",
+    "description": "A ring-lit outpost on the cream cloud deck."
+  },
+  {
+    "id": "neptune",
+    "name": "Neptune",
+    "unlock_prestige": 4,
+    "background_color": "#101e48",
+    "accent_color": "#618ae1",
+    "description": "A blue station riding a distant storm."
+  },
+  {
+    "id": "sun",
+    "name": "Sun",
+    "unlock_prestige": 5,
+    "background_color": "#392235",
+    "accent_color": "#ffc167",
+    "description": "A shielded platform above a golden sea of fire."
+  }
+]

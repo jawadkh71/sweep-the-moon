@@ -1,0 +1,197 @@
+[
+  {
+    "id": "better_broom",
+    "name": "Better Broom",
+    "description": "Stiffer bristles catch fine lunar dust.",
+    "type": "manual",
+    "base_cost": 50,
+    "cost_scale": 1.15,
+    "effect": {
+      "tap_multiplier": 2
+    },
+    "max_level": 1,
+    "unlock_requirement": 0
+  },
+  {
+    "id": "power_broom",
+    "name": "Power Broom",
+    "description": "A charged handle pulls dust into the bristles.",
+    "type": "manual",
+    "base_cost": 500,
+    "cost_scale": 1.15,
+    "effect": {
+      "tap_multiplier": 5
+    },
+    "max_level": 1,
+    "unlock_requirement": 100
+  },
+  {
+    "id": "turbo_broom",
+    "name": "Turbo Broom",
+    "description": "Twin rotors lift a wider trail of regolith.",
+    "type": "manual",
+    "base_cost": 5000,
+    "cost_scale": 1.15,
+    "effect": {
+      "tap_multiplier": 10
+    },
+    "max_level": 1,
+    "unlock_requirement": 1000
+  },
+  {
+    "id": "laser_broom",
+    "name": "Laser Broom",
+    "description": "A line of light loosens the deepest grit.",
+    "type": "manual",
+    "base_cost": 50000,
+    "cost_scale": 1.15,
+    "effect": {
+      "tap_multiplier": 25
+    },
+    "max_level": 1,
+    "unlock_requirement": 10000
+  },
+  {
+    "id": "quantum_broom",
+    "name": "Quantum Broom",
+    "description": "Sweep the same patch in parallel timelines.",
+    "type": "manual",
+    "base_cost": 1000000,
+    "cost_scale": 1.15,
+    "effect": {
+      "tap_multiplier": 100
+    },
+    "max_level": 1,
+    "unlock_requirement": 200000
+  },
+  {
+    "id": "dust_bunny_robot",
+    "name": "Dust Bunny Robot",
+    "description": "A pocket-sized bot combs the surface.",
+    "type": "collector",
+    "base_cost": 100,
+    "cost_scale": 1.15,
+    "effect": {
+      "base_dps": 1
+    },
+    "max_level": 150,
+    "unlock_requirement": 0
+  },
+  {
+    "id": "lunar_vacuum",
+    "name": "Lunar Vacuum",
+    "description": "A rolling canister inhales loose dust.",
+    "type": "collector",
+    "base_cost": 1000,
+    "cost_scale": 1.15,
+    "effect": {
+      "base_dps": 8
+    },
+    "max_level": 150,
+    "unlock_requirement": 200
+  },
+  {
+    "id": "moon_rover",
+    "name": "Moon Rover",
+    "description": "Six wheels carry a broad collection rig.",
+    "type": "collector",
+    "base_cost": 10000,
+    "cost_scale": 1.15,
+    "effect": {
+      "base_dps": 50
+    },
+    "max_level": 150,
+    "unlock_requirement": 2000
+  },
+  {
+    "id": "orbital_sweeper",
+    "name": "Orbital Sweeper",
+    "description": "An orbital rig skims the upper dust layer.",
+    "type": "collector",
+    "base_cost": 100000,
+    "cost_scale": 1.15,
+    "effect": {
+      "base_dps": 300
+    },
+    "max_level": 150,
+    "unlock_requirement": 20000
+  },
+  {
+    "id": "gravity_funnel",
+    "name": "Gravity Funnel",
+    "description": "A gravity well draws dust into storage.",
+    "type": "collector",
+    "base_cost": 1000000,
+    "cost_scale": 1.15,
+    "effect": {
+      "base_dps": 2000
+    },
+    "max_level": 150,
+    "unlock_requirement": 200000
+  },
+  {
+    "id": "polished_visor",
+    "name": "Polished Visor",
+    "description": "Clear optics guide every pass.",
+    "type": "global",
+    "base_cost": 5000,
+    "cost_scale": 4,
+    "effect": {
+      "multiplier": 1.5
+    },
+    "max_level": 3,
+    "unlock_requirement": 0
+  },
+  {
+    "id": "moonlight_boost",
+    "name": "Moonlight Boost",
+    "description": "Reflected light powers the whole crew.",
+    "type": "global",
+    "base_cost": 50000,
+    "cost_scale": 4,
+    "effect": {
+      "multiplier": 2
+    },
+    "max_level": 3,
+    "unlock_requirement": 10000
+  },
+  {
+    "id": "solar_wind_assist",
+    "name": "Solar Wind Assist",
+    "description": "Ride the charged wind across the surface.",
+    "type": "global",
+    "base_cost": 500000,
+    "cost_scale": 4,
+    "effect": {
+      "multiplier": 3
+    },
+    "max_level": 2,
+    "unlock_requirement": 100000
+  },
+  {
+    "id": "alien_tech",
+    "name": "Alien Tech",
+    "description": "Ancient circuits amplify your equipment.",
+    "type": "global",
+    "base_cost": 5000000,
+    "cost_scale": 4,
+    "effect": {
+      "multiplier": 5
+    },
+    "max_level": 2,
+    "unlock_requirement": 1000000
+  },
+  {
+    "id": "dark_matter_engine",
+    "name": "Dark Matter Engine",
+    "description": "Bend spacetime around the operation.",
+    "type": "global",
+    "base_cost": 100000000,
+    "cost_scale": 4,
+    "effect": {
+      "multiplier": 10
+    },
+    "max_level": 2,
+    "unlock_requirement": 20000000
+  }
+]

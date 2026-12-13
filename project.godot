@@ -1,0 +1,34 @@
+config_version=5
+
+[application]
+config/name="Sweep the Moon"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="SweepTheMoonCommunity"
+config/version="1.1.0"
+config/icon="res://art/icon.png"
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/quit_on_go_back=false
+
+[autoload]
+GameManager="*res://autoloads/GameManager.gd"
+Expedition="*res://autoloads/Expedition.gd"
+SaveManager="*res://autoloads/SaveManager.gd"
+AudioManager="*res://autoloads/AudioManager.gd"
+NotificationManager="*res://autoloads/NotificationManager.gd"
+AdManager="*res://autoloads/AdManager.gd"
+
+[display]
+window/size/viewport_width=420
+window/size/viewport_height=800
+window/size/window_width_override=420
+window/size/window_height_override=800
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[rendering]
+textures/vram_compression/import_etc2_astc=true
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.039,0.07,0.12,1)

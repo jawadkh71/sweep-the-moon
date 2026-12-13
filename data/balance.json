@@ -1,0 +1,14 @@
+{
+  "prestige_requirement": 1000000000000000,
+  "prestige_token_formula": "sqrt(dust_collected / 1e12)",
+  "prestige_token_divisor": 1000000000000,
+  "token_multiplier_per_token": 1.02,
+  "offline_cap_hours": 8,
+  "boost_duration_seconds": 1800,
+  "boost_multiplier": 2,
+  "ad_star_shards_reward": 50,
+  "cost_scale_default": 1.15,
+  "auto_save_interval": 60,
+  "taps_per_shard_bonus": 100,
+  "shards_per_tap_bonus": 5
+}

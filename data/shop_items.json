@@ -1,0 +1,72 @@
+[
+  {
+    "id": "wooden_broom",
+    "name": "Wooden Broom",
+    "color": "#df9a55",
+    "type": "broom",
+    "cost": 0
+  },
+  {
+    "id": "silver_broom",
+    "name": "Silver Broom",
+    "color": "#c4deee",
+    "type": "broom",
+    "cost": 50
+  },
+  {
+    "id": "golden_broom",
+    "name": "Golden Broom",
+    "color": "#ffcc54",
+    "type": "broom",
+    "cost": 100
+  },
+  {
+    "id": "crystal_broom",
+    "name": "Crystal Broom",
+    "color": "#62e8e5",
+    "type": "broom",
+    "cost": 200
+  },
+  {
+    "id": "rainbow_broom",
+    "name": "Rainbow Broom",
+    "color": "#fa80bb",
+    "type": "broom",
+    "cost": 500
+  },
+  {
+    "id": "default_suit",
+    "name": "Default Suit",
+    "color": "#ebefe4",
+    "type": "suit",
+    "cost": 0
+  },
+  {
+    "id": "red_suit",
+    "name": "Red Suit",
+    "color": "#f8796e",
+    "type": "suit",
+    "cost": 50
+  },
+  {
+    "id": "blue_suit",
+    "name": "Blue Suit",
+    "color": "#7eb6f8",
+    "type": "suit",
+    "cost": 100
+  },
+  {
+    "id": "alien_suit",
+    "name": "Alien Suit",
+    "color": "#8be3a6",
+    "type": "suit",
+    "cost": 200
+  },
+  {
+    "id": "legendary_suit",
+    "name": "Legendary Suit",
+    "color": "#ffd178",
+    "type": "suit",
+    "cost": 500
+  }
+]
